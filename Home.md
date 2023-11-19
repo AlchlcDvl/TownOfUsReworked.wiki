@@ -1,6 +1,5 @@
 <p align="center">
     <img width="" height="" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Reworked.png" align="center" alt="logo" />
-    <h2 align="center">Town Of Us Reworked</h2>
     <p align="center">Town Of Us but better! (hopefully)
 </p>
 
@@ -19,3 +18,6 @@ Quick warning: This mod adds a whole LOT of stuff, and is currently not very beg
 ***Note: This repo is a fork of [Town of Us Reactivated](https://github.com/eDonnes124/Town-Of-Us-R) and is currently under development.***
 
 ***Also Note: This mod is NOT for mobile and console versions and is NOT host only either, do not ask for a port or a rewrite.***
+
+<p align="center">This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are property of Innersloth LLC.</p>
+<p align="center">© Innersloth LLC.</p>
