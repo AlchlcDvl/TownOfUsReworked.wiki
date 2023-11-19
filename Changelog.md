@@ -34,7 +34,8 @@ Here is a list of all changes made since first release, going from most recent t
 * Visual Fix: Fixed the task list showing the incorrect task location
 * Role Fix: Fixed Miners and Godfather-Miners not having cooldowns
 
-## 0.5.4astion [Crew (Killing)]
+## 0.5.4
+* New Role: Bastion [Crew (Killing)]
 * Addition: Added night vision cameras
 * Addition: You can now optionally download Submerged right from the main menu (LevelImpostor soon to follow)
 * Return: Sounds effects are back
@@ -855,6 +856,9 @@ Here is a list of all changes made since first release, going from most recent t
 * Objectifier Fix: Fixed Fanatic not changing factions properly
 * Role Fix: Fixed Bounty Hunter not being able to check for targets
 * Role Fix: Fixed Vampire Hunter not killing an Undead interactor
+
+## 0.0.1-dev18.5
+* Critical Fix: Fixed games not ending correctly (hopefully)
 
 ## 0.0.1-dev17
 * Addition: Custom nameplates and visors
