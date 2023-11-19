@@ -6,7 +6,7 @@
 - Steam or Epic Games
 - Windows/Linux operating system
 
-To start off any installation, [download](#releases) the Town of Us Reworked zip file corresponding to the installed Among Us version.
+To start off any installation, [download](https://github.com/AlchlcDvl/TownOfUsReworked#releases) the Town of Us Reworked zip file corresponding to the installed Among Us version.
 
 ## Windows Steam Guide
 1. Go to your Steam library.
