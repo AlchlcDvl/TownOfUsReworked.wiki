@@ -1,6 +1,6 @@
 <p align="center">
     <img width="" height="" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Reworked.png" align="center" alt="logo" />
-    <p align="center">Town Of Us but better! (hopefully)
+    Town Of Us but better! (hopefully)
 </p>
 
 <p align="center">
