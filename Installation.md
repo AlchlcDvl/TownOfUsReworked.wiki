@@ -53,3 +53,11 @@ If you still have issues installing Town of Us Reworked, you can join our [Disco
 
 ## Fatal Error in GC
 This is a small issue that you do not need to worry about. Just close and restart the game and it should go away. If it keeps persisting then let me know.
+
+## Uninstallation
+
+For Epic Games and Linux users, delete these files and you're good to go!
+
+![Delete](https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Delete.png)
+
+For Steam users, delete the `Among Us - Reworked` that you created.
