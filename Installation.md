@@ -1,6 +1,4 @@
 
-# Installation
-
 ## Requirements
 - Among Us
 - Steam or Epic Games
