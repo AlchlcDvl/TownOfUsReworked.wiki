@@ -1,4 +1,8 @@
-Here is a list of all changes made since first release, going from most recent to later.
+Here is a list of all changes made since first release, going from most recent to earliest.
+
+## 0.6.2
+* Critical Fix: Fixed the occasional crash
+* Bug Fix: Fixed the desync caused from cancelling delays and effects
 
 ## 0.6.1
 * Improvement: The Random Spawns option has been expanded for additional options
