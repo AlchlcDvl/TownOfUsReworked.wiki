@@ -67,7 +67,8 @@
 - The only condition for becoming a member of this faction is the need to die so that the Necromancer can resurrect you
 
 ## Syndicate Chaos Drive Role Priority
-### This list shows which Syndicate role alignments/roles gain the Chaos Drive first if "Chaos Drive Is Global" is turned off.
+
+This list shows which Syndicate role alignments/roles gain the Chaos Drive first if "Chaos Drive Is Global" is turned off.
 
 1. Promoted Rebel
 2. Syndicate (Disruption)
