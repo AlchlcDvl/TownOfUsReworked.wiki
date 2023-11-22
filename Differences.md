@@ -1,4 +1,3 @@
-
 This is yet another Town Of Us clone, I know. The main reason this mod exists is because I was banned from the Town Of Us Reactivated discord and hated that "The" in "The Glitch" was not being removed. After that I simply looked for help from [Det](https://github.com/FERTAILS) and then slowly learned from there.
 
 > "*I simply taught him on how to make an empty role, and then he FUCKING EXPLODED*" - Det
