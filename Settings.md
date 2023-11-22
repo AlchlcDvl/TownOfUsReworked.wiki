@@ -92,7 +92,7 @@
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
-| Map | Selects the next map | String | Skeld |
+| Map | Selects the next map | String | Whatever you set it to in the pre-lobby menu, otherwise Skeld |
 | ┣ Skeld Chance | The percentage probability of the Skeld map being chosen | Percentage | 0% |
 | ┣ Mira HQ Chance | The percentage probability of the Mira HQ map being chosen | Percentage | 0% |
 | ┣ Polus Chance | The percentage probability of the Polus map being chosen | Percentage | 0% |
