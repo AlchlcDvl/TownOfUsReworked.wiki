@@ -7,6 +7,7 @@
 	<img src="https://badgen.net/static/AmongUs/2023.10.24/yellow">
 	<a href="https://github.com/AlchlcDvl/TownOfUsReworked/releases/"><img src="https://badgen.net/github/release/AlchlcDvl/TownOfUsReworked?icon=github"></a>
 	<a href="https://github.com/AlchlcDvl/TownOfUsReworked/releases"><img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/AlchlcDvl/TownOfUsReworked/total"></a>
+        <a href="https://discord.gg/cd27aDQDY9"> <img src="https://img.shields.io/discord/766765155136307250.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2"></a>
 </p>
 
 An [Among Us](https://store.steampowered.com/app/945360/Among_Us) mod that adds a bunch of features!
