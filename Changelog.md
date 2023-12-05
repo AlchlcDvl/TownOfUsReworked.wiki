@@ -1,5 +1,26 @@
 Here is a list of all changes made since first release, going from most recent to earliest.
 
+## 0.6.3
+* Update: Updated Among Us to 2023.11.28 and BepInEx to 6.0.0-be.679
+* Return: Trapper has returned with a new set of skills!
+* Buff: Medic can now change who the shield is applied to
+* Improvement: You can now view all active settings by pressing Left Shift + Tab
+* Change: The dead body being dragged now changes sides depending on your movement
+* Change: Enforcers can no longer cancel their effects (to avoid them just blowing up their targets)
+* Role Fix: Fixed Monarchs being immune to interactions (alerts, infections and such)
+* Role Fix: Fixed Retributionist-Medics being able to shield revealed Dictators and Mayors
+* Role Fix: Fixed Retributionists being able to copy non-Crew roles (although it did nothing)
+* Bug Fix: Fixed the desync caused by teleportation
+* Bug Fix: Fixed several cases of log spams and general lag
+* Bug Fix: Fixed morphed players having the wrong speeds
+* Bug Fix: Fixed MCI sometimes randomly switching to unintended bots
+* Bug Fix: Fixed sabotages sometimes behaving weirdly
+* Bug Fix: Fixed being unable to open the minimap using the map button
+* Visual Fix: Fixed the start button appearing disabled in lobby
+* Visual Fix: Fixed fading bodies turning into solid colors while fading
+* Visual Fix: Fixed target outline not working properly
+* Vanilla Fix: Fixed task snapping
+
 ## 0.6.2
 * Critical Fix: Fixed the occasional crash
 * Bug Fix: Fixed the desync caused from cancelling delays and effects
