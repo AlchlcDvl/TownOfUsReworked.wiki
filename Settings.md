@@ -9,6 +9,8 @@
 | Ability Duration | How long does the ability last for | Time | 10s |
 | Ability Delay | How much time must pass for the ability to trigger | Time | 5s |
 | Max Ability Uses | How many times can the ability be used if there's a limit on it | Number | 5 |
+| Layer Can Vent | Dictates whether the specified type can vent | Toggle | On |
+| ┗ Layer Can Switch Vents | Dictates whether the specified type can change vents to move around, or else they can only use vents to hide | Toggle | Off |
 
 ***Keep in mind not all layers have to have these types of settings, these settings mentioned above are the most common type of settings for all layers.***
 
