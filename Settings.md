@@ -2,9 +2,10 @@
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
-| Layer | The percentage probability of the specified type appearing in game | Percentage | 0% |
+| Layer Chance | The percentage probability of the specified type appearing in game in Classic, Custom or Killing Only Modes | Percentage | 0% |
 | Layer Count | How many instances of the specified type should spawn in Custom Mode, for certain layers it's the number of pairs | Number | 1 |
 | Layer Is Unique | Dictates whether only one of the specified type should spawn in All Any/Role Lists | Toggle | Off |
+| Layer Is Active | Dictates whether or not the specified type spawns in All Any Mode (since percentages are not a thing there) | Toggle | Off |
 | Ability Cooldown | The cooldown on the ability's button, if any | Time | 25s |
 | Ability Duration | How long does the ability last for | Time | 10s |
 | Ability Delay | How much time must pass for the ability to trigger | Time | 5s |
@@ -50,9 +51,11 @@
 | Confirm Ejects | Displays the roles/factions of ejected players | Toggle | False |
 | ┗ Ejection Reveals Roles | Displays the roles/factions of ejected players | Toggle | False |
 | Enable Game Start Cooldowns | Toggles whether the game start cooldowns are applied or not | Toggle | True |
-| ┗ Game Start Cooldowns | Upon the start of the game, overrides the cooldowns of all roles with a cooldown | Time | 10s |
+| ┗ Game Start Cooldowns | Upon the start of the game, overrides the cooldowns of related abilities to this value | Time | 10s |
 | Enable Meeting End Cooldowns | Toggles whether the meeting end cooldowns are applied or not | Toggle | True |
-| ┗ Meeting End Cooldowns | Upon the end of the meeting, overrides the cooldowns of all roles with a cooldown | Time | 15s |
+| ┗ Meeting End Cooldowns | Upon the end of the meeting, overrides the cooldowns of related abilities to this value | Time | 15s |
+| Enable Ability Failure Cooldowns | Toggles whether the ability failure (when you couldn't use your ability) cooldowns are applied or not | Toggle | True |
+| ┗ Ability Failure Cooldowns | Upon failing to use an ability, overrides the cooldowns of related abilities to this value | Time | 15s |
 | Player Report Distance | how close must a player be to a body to report it | Distance | 3.5m |
 | Chat Cooldown | How much should a player wait to send a message | Time | 3s |
 | Chat Character Limit | How much can a player type out before they can't anymore | Number | 200 |
@@ -151,7 +154,7 @@
 | Vitals Moved to Lab | Whether the Vitals panel is moved into the Laboratory | Toggle | False |
 | Cold Temp Moved to Death Valley | Whether the cold temperature task is moved to death valley | Toggle | False |
 | Reboot Wifi and Chart Course Swapped | Whether the Reboot Wifi and Chart Course swap locations | Toggle | False |
-| Seimic Stabliser Malfunction Countdown | What is the countdown for the seismic sabotage | Time | 60s |
+| Seismic Stabiliser Malfunction Countdown | What is the countdown for the seismic sabotage | Time | 60s |
 
 ## Better Airship Settings
 
@@ -163,7 +166,7 @@
 | Move Vitals | Moves vitals elsewhere on the map | Toggle | False |
 | Move Divert Power | Moves the divert power station elsewhere on the map | Toggle | False |
 | Move Admin Table | Moves admin map elsewhere on the map | String | Don't Move |
-| Move Electrical | Moves the electrical lights staion elsewhere on the map | String | Don't Move |
+| Move Electrical | Moves the electrical lights station elsewhere on the map | String | Don't Move |
 | Min Time For Door Swipe | What is the minimum time required for the card swipe to be correct | Time | 60s |
 | Heli Crash Countdown | What is the countdown for the helicopter crash sabotage | Time | 60s |
 
