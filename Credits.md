@@ -18,12 +18,12 @@
 [Term](https://www.twitch.tv/termboii) - For creating Medium, Blackmailer and Plaguebearer, partially for Transporter and porting to v2021.12.15\
 [Zeo](https://github.com/Zeo666/AllTheRoles) - For the idea of Ruthless and help with migrating to the use of shapeshifter menus\
 [BryBry16](https://github.com/Brybry16/BetterPolus) - For the code used for Better Polus\
-[5up](https://www.twitch.tv/5uppp) and the [Submerine Team](https://github.com/SubmergedAmongUs/Submerged) - For the Submerged map and the inspiration of the Grenadier role\
+[5up](https://www.twitch.tv/5uppp) and the [Submarine Team](https://github.com/SubmergedAmongUs/Submerged) - For the Submerged map and the inspiration of the Grenadier role\
 [Slushigoose](https://github.com/slushiegoose) - For making the mod in the first place\
 [eDonnes](https://github.com/eDonnes124/) - For continuing the mod after it was discontinued\
 [Det](https://github.com/FERTAILS) - For getting me into modding\
 [TownOfHost-TheOtherRoles](https://github.com/music-discussion/TownOfHost-TheOtherRoles) - For a lot of the QoL code plus some chat command ideas, inspiration for the Bastion role\
-[Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials) - For creating most of the custom game options which are now embedded into the mod [here](https://github.com/AlchlcDvl/TownOfUsReworked/tree/master/TownOfUsReworked/CustomOptions)\
+[Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials) - For the custom option system used in pre-0.6.7 versions and still for the basis of the current custom options system found [here](https://github.com/AlchlcDvl/TownOfUsReworked/tree/master/TownOfUsReworked/Options)\
 [VincentVision](https://github.com/VincentVision) - For some code here and there from his version of Town Of Us (which was deleted sadly)\
 [Lunastellia](https://github.com/Lunastellia) - For Better Skeld code\
 [CrowdedMod](https://github.com/CrowdedMods/CrowdedMod) - For allowing to bypass the 15 player limit and is embedded into the mod [here](https://github.com/AlchlcDvl/TownOfUsReworked/tree/master/TownOfUsReworked/Crowded)\
