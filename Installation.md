@@ -60,7 +60,7 @@ If that still does not work, then confirm if you have the right Among Us version
 4. Reinstall the game and redo the mod installation, recreate your copy of the game if necessary.
 
 ### Epic Games
-1. Download the latest downgrade script(DowngradeEpic.ps1) [here](https://github.com/whichtwix/EpicGamesDowngrader/releases/latest).
+1. Download the latest DowngradeEpic.ps1 script [here](https://github.com/whichtwix/EpicGamesDowngrader/releases/latest).
 2. Right click the file and click "run with powershell". If it does not open or instantly closes do the following:
     - Search powershell in your windows search bar and open it.
     - Navigate to the folder the script is in, by doing for example ```cd downloads``` or ```cd desktop```.
@@ -73,7 +73,7 @@ If that still does not work, then confirm if you have the right Among Us version
 If there any problems with the script please check the [faq](https://github.com/whichtwix/EpicGamesDowngrader/tree/main#common-issues), and make contact with the discord server or in a issue [here](https://github.com/whichtwix/EpicGamesDowngrader/issues/new).
 
 ## Issues
-If you still have issues installing Town of Us Reworked, you can join our [Discord](https://discord.gg/cd27aDQDY9) to receive help.
+If you still have issues installing Town of Us Reworked, you can join our [Discord](https://discord.gg/cd27aDQDY9) to receive help or make an [issue](https://github.com/AlchlcDvl/TownOfUsReworked/issues/new).
 
 ## Fatal Error in GC
 This is a small issue that you do not need to worry about. Just close and restart the game and it should go away. If it keeps persisting then let me know.
