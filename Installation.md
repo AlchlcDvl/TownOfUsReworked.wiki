@@ -75,9 +75,6 @@ If there any problems with the script please check the [faq](https://github.com/
 ## Issues
 If you still have issues installing Town of Us Reworked, you can join our [Discord](https://discord.gg/cd27aDQDY9) to receive help or make an [issue](https://github.com/AlchlcDvl/TownOfUsReworked/issues/new).
 
-## Fatal Error in GC
-This is a small issue that you do not need to worry about. Just close and restart the game and it should go away. If it keeps persisting then let me know.
-
 ## Uninstallation
 
 For Epic Games and Linux users, delete these files and you're good to go!
