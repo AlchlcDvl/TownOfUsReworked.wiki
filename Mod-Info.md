@@ -83,11 +83,16 @@ This list shows which Syndicate role alignments/roles gain the Chaos Drive first
 
 The Role List game mode have special entries that are used to allow spawning of roles based on them.
 
-Regular Crew - Spawns only Crew (Support), (Protective), (Investigative) and (Killing) roles
-Regular Intruder - Spawns only Intruder (Deception), (Killing), (Concealing) and (Support) roles
-Regular Syndicate - Spawns only Syndicate (Disruption), (Support) and (Killing) roles
-Regular Neutral - Spawns only Neutral (Evil) and (Benign) roles
-Harmful Neutral - Spawns only Neutral (Killing), (Harbinger) and (Neophyte) roles
+- Regular Crew - Spawns only Crew (Support), (Protective), (Investigative) and (Killing) roles
+- Regular Intruder - Spawns only Intruder (Deception), (Killing), (Concealing) and (Support) roles
+- Regular Syndicate - Spawns only Syndicate (Disruption), (Support) and (Killing) roles
+- Regular Neutral - Spawns only Neutral (Evil) and (Benign) roles
+- Harmful Neutral - Spawns only Neutral (Killing), (Harbinger) and (Neophyte) roles
+- Non Crew - Spawns roles that do not belong to the Crew faction
+- Non Intruder - Spawns roles that do not belong to the Intruder faction
+- Non Syndicate - Spawns roles that do not belong to the Syndicate faction
+- Non Neutral - Spawns roles that do not belong to the Neutral faction
+- Factioned Evils - Spawns roles that belong to either the Intruder or Syndicate factions
 
 ## New Colors
 New colors are added for crewmates to pick from.
@@ -106,11 +111,11 @@ A player's identity in the game is divided into 4 classifications, or Player Lay
 
 The first and most important one is a [Role](#roles). It decides your abilities and goals for the game. Every game, you are guaranteed to have a role as not having one basically means you cannot play the game.
 
-The next one is an [Objectifier](#objectifiers). It provides an alternate way for you to win, and sometimes it may override the your original win condition (see [Corrupted](#corrupted) and [Mafia](#mafia)) or change your win condition mid-game (see [Traitor](#traitor) and [Fanatic](#fanatic)).
+The next one is a [Disposition](#disposition). It provides an alternate way for you to win (see [Overlord](#overlord) and [Lovers](#lovers), and sometimes it may override the your original win condition (see [Corrupted](#corrupted) and [Mafia](#mafia)) or change your win condition mid-game (see [Traitor](#traitor) and [Fanatic](#fanatic)).
 
 The third layer is an [Ability](#abilities). It gives you an additional ability on top of your original abilities, to help boost your chances of winning.
 
-The last layer is a [Modifier](#modifiers). It is a passive affliction, usually negative or benign in nature, that serves no purpose and is there for fun. It cam alter a player's gameplay based on what they might have. For example, [Baits](#bait) and [Diseased](#diseased) players would want to die for their modifiers to take effect.
+The last layer is a [Modifier](#modifiers). It is a passive affliction, usually negative or benign in nature, that serves no purpose and is there for fun. It can alter a player's gameplay based on what they might have. For example, [Baits](#bait) and [Diseased](#diseased) players would want to die for their modifiers to take effect.
 
 With the general explanations out of the way, let's begin with how they are assigned.
 
