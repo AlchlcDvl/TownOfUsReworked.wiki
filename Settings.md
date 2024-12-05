@@ -26,7 +26,7 @@
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
 | Max/Min Role Count | Dictates the minimum/maximum number of roles from the faction will spawn (not a hard cap since role gen might go out of bounds) | Number | 5 |
-| Faction Can Vent | Dictates whether members of this faction can vent, this is then overriden by the specific venting settings for the roles | Toggle | True if not Crew |
+| Faction Can Vent | Dictates whether members of this faction can vent, this is then overwritten by the specific venting settings for the roles | Toggle/String | True (Non-Crew)/Never (Crew) |
 | Vision | How far can members of the faction see | Factor | 1x for Crew, 2x for Intruders and Syndicate, 1.5x for Neutrals |
 | Flashlights | Dictates whether members of the faction use a flashlight or not | Toggle | False |
 
