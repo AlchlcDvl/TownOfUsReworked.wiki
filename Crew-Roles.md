@@ -18,7 +18,7 @@ Each member has a special ability which determines who’s who and can help weed
 ### Alignment: Crew (Protective)
 ### Origin: Town Of Us, based off of the original Retributionist in Town Of Salem
 
-The Altruist is capable of reviving dead players. After a set period of time, the player will be revived, if the revival isn't interrupted. Once a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. The Altruist sacrifices themselves on the last use of their ability. If the revived player has a [Lover](#lovers) and both die together, the Lover is also revived.
+The Altruist is capable of reviving dead players. After a set period of time, the player will be revived, if the revival isn't interrupted. Once a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. The Altruist sacrifices themselves on the last use of their ability. If the revived player has a [Lover](#lovers) and both lovers die together, the Lover is also revived.
 
 ### Game Options
 
@@ -34,7 +34,7 @@ The Altruist is capable of reviving dead players. After a set period of time, th
 ### Origin: Town Of Host: The Other Roles
 ### Attack: Powerful
 
-The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will die.
+The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will be attacked.
 
 ### Game Options
 
@@ -57,7 +57,7 @@ The Chameleon can go invisible to stalk players and see what they do when no one
 
 ### Alignment: Crew (Investigative)
 
-The Coroner gets an alert when someone dies and briefly gets an arrow pointing in the direction of the body. They can autopsy bodies to get some information. The Coroner can then compare that information with players to see if they killed the body or not. They also gets body reports from the bodies they report. The report will include the cause and time of death, the body's faction/role, the killer's faction/role and (according to the settings) the killer's name. The Coroner will not get any information if they report a body when blinded by a Grenadier and framed players will always appear to be the killer.
+The Coroner gets an alert when someone dies and gets an arrow pointing in the direction of the body. They can autopsy bodies to get some information on the killer. The Coroner can then compare that information with players to see if they killed the body or not. They also gets body reports from the bodies they report. The report will include the cause and time of death, the body's faction/role, the killer's faction/role and the killer's name; all of which depend on the settings. The Coroner will not get any information if they report a body when blinded by a Grenadier and framed players will always appear to be the killer.
 
 ### Game Options
 
