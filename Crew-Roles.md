@@ -17,7 +17,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 **Alignment**: Crew (Protective)
 
-**Origin: Town Of Us, based off of the original Retributionist in Town Of Salem**
+**Origin**: Town Of Us, based off of the original Retributionist in Town Of Salem
 
 The Altruist is capable of reviving dead players. After a set period of time, the player will be revived, if the revival isn't interrupted. Once a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. The Altruist sacrifices themselves on the last use of their ability. If the revived player has a [Lover](#lovers) and both lovers die together, the Lover is also revived.
 
