@@ -1,54 +1,9 @@
-## Lighter Darker Colors
-
-- Red - Darker
-- Blue - Darker
-- Green - Darker
-- Pink - Lighter
-- Orange - Lighter
-- Yellow - Lighter
-- Black - Darker
-- White - Lighter
-- Purple - Darker
-- Brown - Darker
-- Cyan - Lighter
-- Lime - Lighter
-- Maroon - Darker
-- Rose - Lighter
-- Banana - Lighter
-- Gray - Darker
-- Tan - Darker
-- Coral - Lighter
-- Watermelon - Darker
-- Chocolate - Darker
-- Sky Blue - Lighter
-- Beige - Lighter
-- Hot Pink - Lighter
-- Turquoise - Lighter
-- Lilac - Lighter
-- Olive - Darker
-- Azure - Lighter
-- Plum - Darker
-- Jungle - Darker
-- Mint - Lighter
-- Chartreuse - Lighter
-- Macau - Darker
-- Tawny - Darker
-- Gold - Lighter
-- Rainbow - Lighter
-- Panda - Lighter
-- Contrast - Darker
-- Chroma - Darker
-- Galaxy - Lighter
-- Fire - Lighter
-- Monochrome - Lighter
-- Mantle - Darker
-- Lava - Lighter
-
 ## Subfactions
 
 **Undead**
 - This subfaction is led by the Dracula
 - There is a limit of how many can be alive in the subfaction
+- The Dracula can only convert once per round
 - If a Vampire Hunter interacts with an Undead, the Undead will be killed
 - Attempting to interact with a Vampire Hunter as an Undead will force them to kill you
 
