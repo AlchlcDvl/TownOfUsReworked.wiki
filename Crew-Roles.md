@@ -15,12 +15,13 @@ Each member has a special ability which determines who’s who and can help weed
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Altruist.png">
 
-**Alignment: Crew (Protective)**
+**Alignment**: Crew (Protective)
+
 **Origin: Town Of Us, based off of the original Retributionist in Town Of Salem**
 
 The Altruist is capable of reviving dead players. After a set period of time, the player will be revived, if the revival isn't interrupted. Once a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. The Altruist sacrifices themselves on the last use of their ability. If the revived player has a [Lover](#lovers) and both lovers die together, the Lover is also revived.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -30,13 +31,15 @@ The Altruist is capable of reviving dead players. After a set period of time, th
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Bastion.png">
 
-### Alignment: Crew (Killing)
-### Origin: Town Of Host: The Other Roles
-### Attack: Powerful
+**Alignment**: Crew (Killing)
+
+**Origin**: Town Of Host: The Other Roles
+
+**Attack**: Powerful
 
 The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will be attacked.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -46,8 +49,9 @@ The Bastion can place bombs in vents. Anyone who tries to interact with the bomb
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Chameleon.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Us
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Us
 
 The Chameleon can go invisible to stalk players and see what they do when no one is around.
 
@@ -55,11 +59,11 @@ The Chameleon can go invisible to stalk players and see what they do when no one
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Coroner.png">
 
-### Alignment: Crew (Investigative)
+**Alignment**: Crew (Investigative)
 
 The Coroner gets an alert when someone dies and gets an arrow pointing in the direction of the body. They can autopsy bodies to get some information on the killer. The Coroner can then compare that information with players to see if they killed the body or not. They also gets body reports from the bodies they report. The report will include the cause and time of death, the body's faction/role, the killer's faction/role and the killer's name; all of which depend on the settings. The Coroner will not get any information if they report a body when blinded by a Grenadier and framed players will always appear to be the killer.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -72,8 +76,9 @@ The Coroner gets an alert when someone dies and gets an arrow pointing in the di
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Crewmate.png">
 
-### Alignment: Crew (Utility)
-### Origin: Among Us
+**Alignment**: Crew (Utility)
+
+**Origin**: Among Us
 
 Just a plain Crew with no abilities and only spawns if all the other roles are taken or set to spawn in Custom mode.
 
@@ -81,12 +86,13 @@ Just a plain Crew with no abilities and only spawns if all the other roles are t
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Detective.png">
 
-### Alignment: Crew (Investigative)
-### Origin: Town Of Us, formed from the fusion of Investigator and Detective and removing body reports
+**Alignment**: Crew (Investigative)
+
+**Origin**: Town Of Us, formed from the fusion of Investigator and Detective and removing body reports
 
 The Detective can examine other players for bloody hands and footprints. If the examined player has killed recently, the Detective will be alerted about it. Once examined, the player's footprints will be visible to the Detective. Framed players will always appear to have bloody hands.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -99,12 +105,13 @@ The Detective can examine other players for bloody hands and footprints. If the 
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Dictator.png">
 
-### Alignment: Crew (Sovereign)
-### Origin: Better TOS Marshall
+**Alignment**: Crew (Sovereign)
+
+**Origin**: Better TOS Marshall
 
 The Dictator has the ability to call tribunals. Upon calling the first tribunal, the Dictator is revealed to all players and any and all existing shields and traps will be broken. After calling a tribunal, during the next meeting, the Dictator can choose to eject one additional person alongside the one voted to be ejected. If the chosen person is a faithful crew, the Dictator commits suicide after the meeting is over. A revealed Dictator cannot be protected, but can be revived.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -116,8 +123,9 @@ The Dictator has the ability to call tribunals. Upon calling the first tribunal,
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Engineer.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Us
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Us
 
 The Engineer can fix sabotages from anywhere on the map and use vents to get across the map easily.
 
@@ -125,8 +133,9 @@ The Engineer can fix sabotages from anywhere on the map and use vents to get acr
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Escort.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Salem
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Salem
 
 The Escort can roleblock players and prevent them from doing anything for a short while. Roleblocking a Serial Killer in blood lust mode will cause the Serial Killer to attack the Escort.
 
@@ -134,12 +143,13 @@ The Escort can roleblock players and prevent them from doing anything for a shor
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Mayor.png">
 
-### Alignment: Crew (Sovereign)
-### Origin: Town Of Salem
+**Alignment**: Crew (Sovereign)
+
+**Origin**: Town Of Salem
 
 The Mayor can reveal themselves as the Mayor to other players. Upon doing so, the value of their vote increases and any and all existing shields and traps will be broken. A revealed Mayor cannot be protected, but can be revived.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -151,12 +161,13 @@ The Mayor can reveal themselves as the Mayor to other players. Upon doing so, th
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Medic.png">
 
-### Alignment: Crew (Protective)
-### Origin: Town Of Us
+**Alignment**: Crew (Protective)
+
+**Origin**: Town Of Us
 
 The Medic can give any player a shield that will grant them Powerful defense. The Medic can choose who they give thier shield to, and can take their shield back if needed. Shielded players have a green ✚ next to their names.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -168,12 +179,13 @@ The Medic can give any player a shield that will grant them Powerful defense. Th
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Medium.png">
 
-### Alignment: Crew (Investigative)
-### Origin: Town Of Us
+**Alignment**: Crew (Investigative)
+
+**Origin**: Town Of Us
 
 The Medium can mediate to be able to see ghosts. If the Medium uses this ability, the Medium and the dead player will be able to see each other and communicate with actions from beyond the grave!
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -185,13 +197,14 @@ The Medium can mediate to be able to see ghosts. If the Medium uses this ability
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Monarch.png">
 
-### Alignment: Crew (Sovereign)
-### Origin: Traitors In Salem King/Town Of Salem 2 Monarch
+**Alignment**: Crew (Sovereign)
+
+**Origin**: Traitors In Salem King/Town Of Salem 2 Monarch
 ### Defense: Basic with an alive Knight
 
 The Monarch can appoint players as knights. When the next meeting is called, all knighted players will be announced. Knighted players will have the value of their votes increased. For as long as a Knight is alive, the Monarch gets basic defense. Knighted players have a pinkish red κ next to their names. The Monarch is alerted when a knight dies.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -204,7 +217,7 @@ The Monarch can appoint players as knights. When the next meeting is called, all
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Mystic.png">
 
-### Alignment: Crew (Auditor)
+**Alignment**: Crew (Auditor)
 
 The Mystic can only spawn when there is at least one Neutral (Neophyte) role present in the game. Whenever someone's subfaction is changed, the Mystic will be alerted about it. The Mystic can also investigate players to see if their subfactions have been changed. If the target belongs to a subfaction, or that the target's subfaction is different from the Mystic's (in the case of a converted Mystic), the Mystic's screen will flash red, otherwise it will flash green. It will not, however, work on the Neutral (Neophyte) roles themselves so even people who flashed green might still be evil. Once all subfactions are dead, the Mystic becomes a Seer. Framed players will appear to have their subfactions changed.
 
@@ -212,12 +225,13 @@ The Mystic can only spawn when there is at least one Neutral (Neophyte) role pre
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Operative.png">
 
-### Alignment: Crew (Investigative)
-### Origin: Town Of Us, formed from the fusion of Town Of Us Spy and Trapper
+**Alignment**: Crew (Investigative)
+
+**Origin**: Town Of Us, formed from the fusion of Town Of Us Spy and Trapper
 
 The Operative can place bugs around the map. When players enter the range of the bug and stay within it for a certain amount of time, they trigger it. In the following meeting, all players who triggered a bug will have their role displayed to the Operative. However, this is done so in a random order, not stating who entered the bug, nor what role a specific player is. The Operative also gains more information when on Admin Table and on Vitals. On Admin Table, the Operative can see the colors of every person on the map. When on Vitals, the Operative is shown how long someone has been dead for.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -232,12 +246,13 @@ The Operative can place bugs around the map. When players enter the range of the
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Retributionist.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Us Imitator
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Us Imitator
 
 The Retributionist can mimic dead crewmates. During meetings, the Retributionist can select who they are going to mimic for the following round from the dead. It should be noted the Retributionist can not use all Crew roles and cannot use any Non-Crew role. The cooldowns, limits and everything will be set by the settings for their respective roles.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -247,12 +262,13 @@ The Retributionist can mimic dead crewmates. During meetings, the Retributionist
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Revealer.png">
 
-### Alignment: Crew (Utility)
-### Origin: Town Of Us Haunter
+**Alignment**: Crew (Utility)
+
+**Origin**: Town Of Us Haunter
 
 The Revealer is a dead Crew. Upon finishing all their tasks, the evils, and possibly their roles, will be revealed to all other alive Crew. However, if the Revealer is clicked they lose their ability to reveal evils and are once again a normal ghost.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -267,7 +283,7 @@ The Revealer is a dead Crew. Upon finishing all their tasks, the evils, and poss
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Seer.png">
 
-### Alignment: Crew (Investigative)
+**Alignment**: Crew (Investigative)
 
 The Seer only spawns if there are roles capable of changing their initial roles or if there's a [Traitor](#traitor) or [Fanatic](#fanatic) in the game. The Seer can investigate players to see if their role is different from what they started out as. If a player's role has changed, the Seer's screen will flash red, otherwise it will flash green. If all players capable of changing or have changed their initial roles are dead, the Seer becomes a Sheriff. Framed players will appear to have their role changed.
 
@@ -275,12 +291,13 @@ The Seer only spawns if there are roles capable of changing their initial roles 
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Sheriff.png">
 
-### Alignment: Crew (Investigative)
-### Origin: Town Of Us Seer
+**Alignment**: Crew (Investigative)
+
+**Origin**: Town Of Us Seer
 
 The Sheriff can reveal the alliance of other players. Based on settings, the Sheriff can find out whether a player is Good or Evil. The Sheriff's screen will flash green or red depending on the results and settings. Framed players will appear to be evil. Promoted Godfathers and Rebels will not appear to be evil.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -291,12 +308,13 @@ The Sheriff can reveal the alliance of other players. Based on settings, the She
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Shifter.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Us
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Us
 
 The Shifter can swap roles with someone, as long as they are a valid Crew. If the shift is unsuccessful or the target is framed, the Shifter dies.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -306,12 +324,13 @@ The Shifter can swap roles with someone, as long as they are a valid Crew. If th
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Tracker.png">
 
-### Alignment: Crew (Investigative)
-### Origin: Town Of Us + The Other Roles
+**Alignment**: Crew (Investigative)
+
+**Origin**: Town Of Us + The Other Roles
 
 The Tracker can track others during a round. Once they track someone, an arrow is continuously pointing to them, which updates in set intervals.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -322,12 +341,13 @@ The Tracker can track others during a round. Once they track someone, an arrow i
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Transporter.png">
 
-### Alignment: Crew (Support)
-### Origin: Town Of Salem
+**Alignment**: Crew (Support)
+
+**Origin**: Town Of Salem
 
 The Transporter can swap the locations of two players at will. Being transported plays an animation that's visible to all players and renderers the targets immobile for the duration of the transportation. During the transportation, they can be targeted by anyone, even those of their own team. This means that the Transporter is capable of making evils on the same team attack each other.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
@@ -337,9 +357,11 @@ The Transporter can swap the locations of two players at will. Being transported
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Trapper.png">
 
-### Alignment: Crew (Protective)
-### Origin: Town Of Salem
-### Attack: Powerful
+**Alignment**: Crew (Protective)
+
+**Origin**: Town Of Salem
+
+**Attack**: Powerful
 
 The Trapper can build traps and place them on other players. These traps will either register an interacter's role, or attack an attacker. At the start of the next meeting, the Trapper is told whether they attacked someone or not. If not, the Trapper gets a list of roles that interacted with the trapped targets in a random order. Trapped players have a pink ∮ next to their names.
 
@@ -347,9 +369,11 @@ The Trapper can build traps and place them on other players. These traps will ei
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/VampireHunter.png">
 
-### Alignment: Crew (Auditor)
-### Origin: Town Of Salem
-### Attack: Unstoppable against Undead only
+**Alignment**: Crew (Auditor)
+
+**Origin**: Town Of Salem
+
+**Attack**: Unstoppable against Undead only
 ### Defense: Invincible against Undead only
 
 The Vampire Hunter only spawns if there are Undead in the game. They can check players to see if they are an Undead. When the Vampire Hunter finds them, the target is killed. Otherwise they only interact and nothing else happens. When all Undead are dead, the Vampire Hunter turns into a Vigilante with one bullet. Interacting with a Vampire Hunter as an Undead will force the Vampire Hunter to attack you. Framed players will behave like an Undead to the Vampire Hunter. The Vampire Hunter knows if they target they actually killed is an Undead or not.
@@ -358,9 +382,11 @@ The Vampire Hunter only spawns if there are Undead in the game. They can check p
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Veteran.png">
 
-### Alignment: Crew (Killing)
-### Origin: Town Of Salem
-### Attack: Powerful when on alert
+**Alignment**: Crew (Killing)
+
+**Origin**: Town Of Salem
+
+**Attack**: Powerful when on alert
 ### Defense: Basic when on alert
 
 The Veteran can go on alert. Anyone who interacts with a Veteran on alert will be killed by the Veteran in question.
@@ -369,13 +395,15 @@ The Veteran can go on alert. Anyone who interacts with a Veteran on alert will b
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Vigilante.png">
 
-### Alignment: Crew (Killing)
-### Origin: Town Of Us Sheriff
-### Attack: Basic
+**Alignment**: Crew (Killing)
+
+**Origin**: Town Of Us Sheriff
+
+**Attack**: Basic
 
 The Vigilante can kill. However, if they kill someone they shouldn't, they instead kill themselves. Framed players are guaranteed to die without the risk of the Vigilante misfiring.
 
-### Game Options
+**Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
