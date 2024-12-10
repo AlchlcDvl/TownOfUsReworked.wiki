@@ -58,7 +58,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 The Chameleon can go invisible to stalk players and see what they do when no one is around.
 
-<br><br>
+<br>
 
 ## Coroner
 
@@ -86,6 +86,8 @@ The Coroner gets an alert when someone dies and gets an arrow pointing in the di
 **Origin**: Among Us
 
 Just a plain Crew with no abilities and only spawns if all the other roles are taken or set to spawn in Custom mode.
+
+<br>
 
 ## Detective
 
@@ -133,6 +135,8 @@ The Dictator has the ability to call tribunals. Upon calling the first tribunal,
 **Origin**: Town Of Us
 
 The Engineer can fix sabotages from anywhere on the map and use vents to get across the map easily.
+
+<br>
 
 ## Escort
 
