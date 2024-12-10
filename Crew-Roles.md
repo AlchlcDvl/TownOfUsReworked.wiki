@@ -2,7 +2,7 @@
 
 Each member has a special ability which determines who’s who and can help weed out the evils. The main theme of this faction is deduction and goodwill. This faction is an uninformed majority meaning they make up most of the players and don't who the other members are. The Crew can do tasks which act like a timer for non-Crew.
 
-<br></br>
+<br>
 
 **Crew Settings**
 
@@ -21,13 +21,14 @@ Each member has a special ability which determines who’s who and can help weed
 
 **Origin**: Town Of Us, based off of the original Retributionist in Town Of Salem
 
-The Altruist is capable of reviving dead players. After a set period of time, the player will be revived, if the revival isn't interrupted. Once a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. The Altruist sacrifices themselves on the last use of their ability. If the revived player has a [Lover](#lovers) and both lovers die together, the Lover is also revived.
+**Revive**: The Altruist can revive dead players. This, however, takes time. If the revive is interrupted by a meeting, the player will not be revived, however the Altruist will not be refunded their revive attempt. When a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. If set to do so, the Altruist will sacrifice themselves on the end of their last revive. If the revived player has a [Lover](https://github.com/AlchlcDvl/TownOfUsReworked/wiki/Dispositions#lovers) and both lovers die together, that Lover is also revived.
 
 **Game Options**
 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
 | Target's Body Disappears On Beginning Of Revive | Whether the reviving body disappears upon start of the revival | Toggle | False |
+| Sacrifice On Last Revive | Whether the Altruist dies after having completed their last revival | Toggle | True |
 
 ## Bastion
 
@@ -39,7 +40,7 @@ The Altruist is capable of reviving dead players. After a set period of time, th
 
 **Attack**: Powerful
 
-The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will be attacked.
+**Bomb**: The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will be attacked.
 
 **Game Options**
 
@@ -56,6 +57,8 @@ The Bastion can place bombs in vents. Anyone who tries to interact with the bomb
 **Origin**: Town Of Us
 
 The Chameleon can go invisible to stalk players and see what they do when no one is around.
+
+<br>
 
 ## Coroner
 
