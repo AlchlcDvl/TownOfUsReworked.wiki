@@ -36,7 +36,7 @@ To start off any installation, [download](https://github.com/AlchlcDvl/TownOfUsR
 16. Add the folder as a exclusion for any antivirus you have and for windows defender.
 
 ## Linux Steam Guide
-1. Extract the contents of the zip file to `~/.steam/steam/steamapps/common/Among Us`.
+1. Extract the contents of the zip file to `~/.steam/steam/steamapps/common/Among Us` (or wherever your Among Us is installed).
 2. Enable `winhttp.dll` via the proton winecfg; [here's how](https://docs.bepinex.dev/articles/advanced/steam_interop.html#open-winecfg-for-the-target-game).
 3. Launch the game via Steam.
 
