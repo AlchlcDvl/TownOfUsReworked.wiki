@@ -58,7 +58,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 The Chameleon can go invisible to stalk players and see what they do when no one is around.
 
-<br>
+<br><br>
 
 ## Coroner
 
