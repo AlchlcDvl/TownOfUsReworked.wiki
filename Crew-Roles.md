@@ -200,7 +200,8 @@ The Medium can mediate to be able to see ghosts. If the Medium uses this ability
 **Alignment**: Crew (Sovereign)
 
 **Origin**: Traitors In Salem King/Town Of Salem 2 Monarch
-### Defense: Basic with an alive Knight
+
+**Defense**: Basic with an alive Knight
 
 The Monarch can appoint players as knights. When the next meeting is called, all knighted players will be announced. Knighted players will have the value of their votes increased. For as long as a Knight is alive, the Monarch gets basic defense. Knighted players have a pinkish red κ next to their names. The Monarch is alerted when a knight dies.
 
@@ -374,7 +375,8 @@ The Trapper can build traps and place them on other players. These traps will ei
 **Origin**: Town Of Salem
 
 **Attack**: Unstoppable against Undead only
-### Defense: Invincible against Undead only
+
+**Defense**: Invincible against Undead only
 
 The Vampire Hunter only spawns if there are Undead in the game. They can check players to see if they are an Undead. When the Vampire Hunter finds them, the target is killed. Otherwise they only interact and nothing else happens. When all Undead are dead, the Vampire Hunter turns into a Vigilante with one bullet. Interacting with a Vampire Hunter as an Undead will force the Vampire Hunter to attack you. Framed players will behave like an Undead to the Vampire Hunter. The Vampire Hunter knows if they target they actually killed is an Undead or not.
 
@@ -387,7 +389,8 @@ The Vampire Hunter only spawns if there are Undead in the game. They can check p
 **Origin**: Town Of Salem
 
 **Attack**: Powerful when on alert
-### Defense: Basic when on alert
+
+**Defense**: Basic when on alert
 
 The Veteran can go on alert. Anyone who interacts with a Veteran on alert will be killed by the Veteran in question.
 
