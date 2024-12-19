@@ -6,12 +6,13 @@ Jokes aside, this mod has now become my own twist on what Town Of Us should have
 
 In this mod, we have :-
 - New Roles, Abilities and Modifiers (which is a given)
-- New Layer called Objectifiers
+- New Layer called Dispositions
 - New Faction: Syndicate
 - New Mechanic: Subfactions where your alignment now belongs that that subfaction while wielding the role from your proper faction
 - New Mechanic: Your final allegiance at the end of the game is no longer guaranteed to stay the same at the start of the game
 - A lot of new features
 - Reworks for existing layers
+- Unique interactions between different layers to enhance games
 - A lot of improvements and QOL changes
 - Vanilla settings were integrated into the mod along with a lot more customisation
 - Improved win conditions so games actually end the way they are supposed to without being unfair
