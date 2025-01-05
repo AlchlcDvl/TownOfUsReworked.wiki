@@ -63,9 +63,6 @@ This mode is the unofficial addition of the Hide And Seek game mode that people 
 | Name | Description | Type | Default |
 |------|-------------|------|---------|
 | Game Type | What mode of Hide And Seek is to be played | String | Classic |
-| Common Tasks | How many common tasks must be assigned | Number | 4 |
-| Long Tasks | How many long tasks must be assigned | Number | 4 |
-| Short Tasks | How many short tasks must be assigned | Number | 4 |
 | Hunter Count | How many Hunters should spawn in | Number | 1 |
 | Hunt Cooldown | The cooldown on the Hunter's Hunt button | Time | 10s |
 | Start Time | The delayed start that the Hunters have when the game begins, to allow the Hunted to find places to hide/finish tasks fast | Time | 10s |
@@ -80,10 +77,3 @@ This mode is the unofficial addition of the Hide And Seek game mode that people 
 ## Task Race
 
 This mode is a skill check mode to see who's the best at planning their task path and finishing tasks. No one can kill each other and must race to be the first one to finish their tasks.
-
-### Task Race Settings
-
-| Name | Description | Type | Default |
-|------|-------------|------|---------|
-| Common Tasks | How many common tasks must be assigned | Number | 4 |
-| Short Tasks | How many short tasks must be assigned | Number | 4 |
