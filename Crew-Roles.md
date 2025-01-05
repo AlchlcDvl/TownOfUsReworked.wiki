@@ -2,17 +2,6 @@
 
 Each member has a special ability which determines who’s who and can help weed out the evils. The main theme of this faction is deduction and goodwill. This faction is an uninformed majority meaning they make up most of the players and don't who the other members are. The Crew can do tasks which act like a timer for non-Crew.
 
-<br>
-
-**Crew Settings**
-
-| Name | Description | Type | Default |
-|------|-------------|------|---------|
-| Common Tasks | How many common tasks must be assigned | Number | 2 |
-| Long Tasks | How many long tasks must be assigned | Number | 1 |
-| Short Tasks | How many short tasks must be assigned | Number | 4 |
-| Crew Ghost Tasks Count To Win | Dictates whether dead Crew should finish their tasks or not to achieve a task win | Toggle | True |
-
 ## Altruist
 
 <img align="right" width="" height="200" src="https://github.com/AlchlcDvl/TownOfUsReworked/blob/master/Images/Altruist.png">
@@ -21,7 +10,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 **Origin**: Town Of Us, based off of the original Retributionist in Town Of Salem
 
-**Revive**: The Altruist can revive dead players. This, however, takes time. If the revive is interrupted by a meeting, the player will not be revived, however the Altruist will not be refunded their revive attempt. When a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. If set to do so, the Altruist will sacrifice themselves on the end of their last revive. If the revived player has a [Lover](https://github.com/AlchlcDvl/TownOfUsReworked/wiki/Dispositions#lovers) and both lovers die together, that Lover is also revived.
+**Revive** (Round, Limited): The Altruist can revive dead players. This, however, takes time. If the revive is interrupted by a meeting, the player will not be revived, however the Altruist will not be refunded their revive attempt. When a player is revived, all evil players will be notified of the revival and will have an arrow pointing towards the revived player. If set to do so, the Altruist will sacrifice themselves on the end of their last revive. If the revived player has a [Lover](https://github.com/AlchlcDvl/TownOfUsReworked/wiki/Dispositions#lovers) and both lovers die together, that Lover is also revived.
 
 **Game Options**
 
@@ -40,7 +29,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 **Attack**: Powerful
 
-**Bomb**: The Bastion can place bombs in vents. Anyone who tries to interact with the bombed vent will be attacked.
+**Bomb** (Round, Limited): The Bastion can place bombs in vents. Anyone who tries to interact with or move to the bombed vent will be attacked.
 
 **Game Options**
 
@@ -56,7 +45,7 @@ Each member has a special ability which determines who’s who and can help weed
 
 **Origin**: Town Of Us
 
-The Chameleon can go invisible to stalk players and see what they do when no one is around.
+**Stalk** (Round, Limited): The Chameleon can go invisible to stalk players and see what they do when no one is around.
 
 <br>
 
@@ -66,6 +55,9 @@ The Chameleon can go invisible to stalk players and see what they do when no one
 
 **Alignment**: Crew (Investigative)
 
+**Autopsy** (Round): The Coroner can autopsy a body to gain information on the body's killer. After autopsying the Coroner can report the body to get a report.
+
+**Body Report** (Meeting, Passive): At the start of the meeting, the 
 The Coroner gets an alert when someone dies and gets an arrow pointing in the direction of the body. They can autopsy bodies to get some information on the killer. The Coroner can then compare that information with players to see if they killed the body or not. They also gets body reports from the bodies they report. The report will include the cause and time of death, the body's faction/role, the killer's faction/role and the killer's name; all of which depend on the settings. The Coroner will not get any information if they report a body when blinded by a Grenadier and framed players will always appear to be the killer.
 
 **Game Options**
