@@ -50,10 +50,6 @@ In this mode, you can make a set list of what roles can spawn. You can decide th
 | Ban Crewmate/Anarchist/Impostor/Murderer | These are free ban slots to block the specified role from spawning | Toggle | True |
 | Enable Revealer/Phantom/Ghoul/Banshee | These are extra slots to allow the spawning of the postmortal role of that type | Toggle | True |
 
-## Custom
-
-This mode is basically Classic, but you can decide how many instances of the layer can spawn in the game.
-
 ## Hide And Seek
 
 This mode is the unofficial addition of the Hide And Seek game mode that people used to play before the vanilla Hide And Seek was added. Only two roles spawn, and this mode can have two types. The Classic type makes it so that the Hunters have to kill everyone else, but their numbers do not increase. In the Infection type, however, the Hunters turn the Hunted into their own teammates.
